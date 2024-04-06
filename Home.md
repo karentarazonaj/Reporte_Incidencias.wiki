@@ -1,8 +1,5 @@
 # PROYECTO PRUEBAS AUTOMATIZADAS DE SOFTWARE
 
-## Información General
-
-
 ## Conformación de Equipo
 
 Apellidos | Nombres  | Emails Uniandes | Usuario GitHub | ¿Es Lider?
