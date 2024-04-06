@@ -2,4 +2,5 @@
 * [Funcionalidades]()
 * [Modelo GUI]()
 * [Modelo De Dominio]()
+* [Inventario Pruebas Exploratorias]()
 
