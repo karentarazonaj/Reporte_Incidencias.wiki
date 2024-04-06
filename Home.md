@@ -1,6 +1,6 @@
-#PROYECTO PRUEBAS AUTOMATIZADAS DE SOFTWARE
+# PROYECTO PRUEBAS AUTOMATIZADAS DE SOFTWARE
 
-##Información General
+## Información General
 
 
 ## Conformación de Equipo
