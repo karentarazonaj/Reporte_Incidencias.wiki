@@ -1,4 +1,4 @@
-# PROYECTO PRUEBAS AUTOMATIZADAS DE SOFTWARE
+# Proyecto Pruebas Automatizadas de Software
 
 ## Conformación de Equipo
 
