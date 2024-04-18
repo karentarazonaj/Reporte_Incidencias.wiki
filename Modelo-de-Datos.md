@@ -13,4 +13,5 @@ miembro | Entidad que representa los miembros que se han suscrito a la aplicaci�
 red_social | Entidad que representa la información de las redes sociales con que cuenta la aplicación  |
 pagina | Entidad que representa cada una de las páginas que los usuarios crean para su portal web | 
 estado_pagina | Catálogo que representa los estados de la página | Estos estados pueden ser borrador o publicado
-estado_pagina | Catálogo que representa los estados de la página | Estos estados pueden ser borrador o publicado 
+tipo_pagina | Catalogo que representa el tipo de página que se publicará | Este tipo puede ser una pagina web o post
+tipo_acceso | Catalogo que el tipo de acceso representa el tipo de página que se publicará | Este tipo puede ser una pagina web o post 
