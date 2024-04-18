@@ -12,3 +12,5 @@ sitio_web | Entidad que representa el catalogo de roles que tendrá el sistema |
 miembro | Entidad que representa los miembros que se han suscrito a la aplicación | 
 red_social | Entidad que representa la información de las redes sociales con que cuenta la aplicación  |
 pagina | Entidad que representa cada una de las páginas que los usuarios crean para su portal web | 
+estado_pagina | Catálogo que representa los estados de la página | Estos estados pueden ser borrador o publicado
+estado_pagina | Catálogo que representa los estados de la página | Estos estados pueden ser borrador o publicado 
