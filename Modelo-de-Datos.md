@@ -9,5 +9,6 @@ Concepto | Descripción | Observaciones
 usuario | Entidad que representa la información de un usuario de la aplicación |  
 role | Entidad que representa el catalogo de roles que tendrá el sistema | Se cuenta con roles: Administrador y Suscriptor
 sitio_web | Entidad que representa el catalogo de roles que tendrá el sistema | Se cuenta con roles: Administrador y Suscriptor
-miembro |  | 
-red_social |  | 
+miembro | Entidad que representa los miembros que se han suscrito a la aplicación | 
+red_social | Entidad que representa la información de las redes sociales con que cuenta la aplicación  |
+pagina | Entidad que representa cada una de las páginas que los usuarios crean para su portal web | 
