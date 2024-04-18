@@ -1,6 +1,6 @@
 ## Diagrama Entidad - Relación
 
-![diagrama-er](https://raw.githubusercontent.com/wiki/karentarazonaj/Reporte_Incidencias/documentacion/pruebas_software/semana3/Diagrama_ER_final.png)
+![diagrama-er](https://raw.githubusercontent.com/wiki/karentarazonaj/Reporte_Incidencias/documentacion/pruebas_software/semana3/Diagrama_ER_Final.png)
 
 # Glosario
 
