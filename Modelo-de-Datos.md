@@ -6,5 +6,6 @@
 
 Concepto | Descripción | Observaciones
 -- | -- | --
-Recetario | Clase que representa la 			aplicación Recetario |  
-Logo Recetario | Atributo que almacena el 			logo del Recetario | Cadena de caracteres que 			contiene la ruta a la imagen
+Usuario | Entidad que representa la información de un usuario de la aplicación |  
+Role | Entidad que representa el catalogo de roles que tendrá el sistema | Se cuenta con roles: Administrador y Suscriptor
+
