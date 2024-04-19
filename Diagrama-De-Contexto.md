@@ -1,0 +1,1 @@
+!(diagrama-contexto)(https://github.com/karentarazonaj/Reporte_Incidencias/documentacion/pruebas_software/Semana3/DiagramaContexto.png)
