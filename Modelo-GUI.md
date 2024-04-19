@@ -3,7 +3,7 @@
 ![modelo-gui](https://raw.githubusercontent.com/wiki/karentarazonaj/Reporte_Incidencias/documentacion/pruebas_software/semana1/Modelo_GUI.png)
 
 
-### Descripción de las transiciones del Modelo GUI
+## Descripción de las transiciones del Modelo GUI
 
 | ID Transición| Descripción |
 -- | --
