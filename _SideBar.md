@@ -2,6 +2,6 @@
 ### Semana 1
 * [Funcionalidades](https://github.com/karentarazonaj/Reporte_Incidencias/wiki/Funcionalidades)
 * [Modelo GUI](https://github.com/karentarazonaj/Reporte_Incidencias/wiki/Modelo-GUI)
-* [Modelo De Datos](https://github.com/karentarazonaj/Reporte_Incidencias/wiki/Modelo-de-Dominio)
+* [Modelo De Datos](https://github.com/karentarazonaj/Reporte_Incidencias/wiki/Modelo-de-Datos)
 * [Inventario Pruebas Exploratorias](https://github.com/karentarazonaj/Reporte_Incidencias/wiki/Inventario-Pruebas-Exploratorias)
 
