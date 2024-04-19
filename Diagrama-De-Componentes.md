@@ -1,3 +1,5 @@
+# Diagrama de Componentes
+
 ![diagrama-contexto](https://github.com/karentarazonaj/Reporte_Incidencias/wiki/documentacion/pruebas_software/semana3/Diagrama_Componentes.jpeg)
 
 # Glosario
