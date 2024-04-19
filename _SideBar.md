@@ -3,5 +3,7 @@
 * [Funcionalidades](https://github.com/karentarazonaj/Reporte_Incidencias/wiki/Funcionalidades)
 * [Modelo GUI](https://github.com/karentarazonaj/Reporte_Incidencias/wiki/Modelo-GUI)
 * [Modelo De Datos](https://github.com/karentarazonaj/Reporte_Incidencias/wiki/Modelo-de-Datos)
+* [Diagrama de Contexto](https://github.com/karentarazonaj/Reporte_Incidencias/wiki/Diagrama-De-Contexto)
 * [Inventario Pruebas Exploratorias](https://github.com/karentarazonaj/Reporte_Incidencias/wiki/Inventario-Pruebas-Exploratorias)
+
 
